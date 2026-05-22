@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paket za Vzdrževanje higiene Avtodoma | IZAEFFECT</title>
+  <meta name="description" content="Celovit paket za vzdrževanje avtodoma: dezinfekcija vodnega sistema brez klora, nevtralizacija vonjav in zaščita tkanin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --orange: #e85d04;
+      --orange-light: #f48c06;
+      --red: #c1121f;
+      --green: #2d6a4f;
+      --green-cta: #1b7a3e;
+      --dark: #1a1a1a;
+      --mid: #333;
+      --muted: #666;
+      --light-bg: #f8f4f0;
+      --border: #e0d8cf;
+      --warning-bg: #fff3cd;
+      --warning-border: #ffc107;
+      --info-bg: #e8f4fd;
+      --info-border: #2196f3;
+    }
+
+    body {
+      font-family: 'Merriweather', Georgia, serif;
+      color: var(--dark);
+      background: #fff;
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    /* TOP BAR */
+    .top-bar {
+      background: var(--orange);
+      color: #fff;
+      text-align: center;
+      padding: 10px 16px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    /* HEADER */
+    header {
+      border-bottom: 2px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #fff;
+    }
+    .logo {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--dark);
+      letter-spacing: -0.5px;
+    }
+    .logo span { color: var(--orange); }
+    .header-email {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .header-email:hover { color: var(--orange); }
+
+    /* ARTICLE WRAPPER */
+    .article-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 48px 0 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-category {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--orange);
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(24px, 4vw, 38px);
+      line-height: 1.25;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 24px;
+    }
+    .author-line {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: var(--muted);
+      font-style: italic;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .author-line::before {
+      content: '';
+      display: inline-block;
+      width: 32px;
+      height: 2px;
+      background: var(--orange);
+    }
+
+    /* ARTICLE BODY */
+    .article-body {
+      padding: 40px 0;
+    }
+    .article-body p {
+      margin-bottom: 24px;
+      color: var(--mid);
+    }
+    .article-body p:first-child { font-size: 18px; }
+    .article-body strong { color: var(--dark); }
+    .article-body em { font-style: italic; color: var(--muted); }
+
+    /* SECTION HEADINGS */
+    h2 {
+      font-size: clamp(20px, 3vw, 28px);
+      line-height: 1.3;
+      margin: 48px 0 20px;
+      color: var(--dark);
+    }
+    h3 {
+      font-size: 20px;
+      margin: 32px 0 14px;
+      color: var(--dark);
+    }
+
+    /* CALLOUT BOXES */
+    .callout {
+      border-left: 4px solid var(--orange-light);
+      background: var(--warning-bg);
+      border-radius: 0 8px 8px 0;
+      padding: 20px 24px;
+      margin: 32px 0;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .callout .callout-title {
+      font-weight: 700;
+      font-size: 16px;
+      margin-bottom: 8px;
+      color: var(--dark);
+    }
+    .callout.info {
+      border-left-color: var(--info-border);
+      background: var(--info-bg);
+    }
+    .callout.danger {
+      border-left-color: var(--red);
+      background: #fef0f0;
+    }
+
+    /* DIVIDER IMAGE PLACEHOLDER */
+    .img-block {
+      width: 100%;
+      margin: 32px 0;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .img-block img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .img-placeholder {
+      width: 100%;
+      min-height: 240px;
+      background: linear-gradient(135deg, #dde3e9 0%, #b8c5d0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: #6b7c8d;
+      border-radius: 10px;
+      margin: 32px 0;
+    }
+
+    /* BULLET LISTS */
+    .check-list, .cross-list {
+      list-style: none;
+      margin: 16px 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .check-list li, .cross-list li {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      padding-left: 28px;
+      position: relative;
+      color: var(--mid);
+    }
+    .check-list li::before {
+      content: '✅';
+      position: absolute;
+      left: 0;
+      font-size: 14px;
+    }
+    .cross-list li::before {
+      content: '❌';
+      position: absolute;
+      left: 0;
+      font-size: 14px;
+    }
+
+    /* PRODUCT CARDS */
+    .product-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      margin: 40px 0;
+      background: var(--light-bg);
+    }
+    .product-badge {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+    .product-card h3 {
+      margin-top: 0;
+      font-size: 22px;
+      color: var(--dark);
+    }
+    .product-card p {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--mid);
+      margin-bottom: 16px;
+    }
+
+    /* BEFORE / AFTER */
+    .before-after {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 20px 0;
+    }
+    .ba-block {
+      border-radius: 8px;
+      overflow: hidden;
+      position: relative;
+    }
+    .ba-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 6px 12px;
+      text-align: center;
+    }
+    .ba-label.before { background: #f0d0d0; color: var(--red); }
+    .ba-label.after  { background: #d0f0d8; color: var(--green); }
+    .ba-img {
+      width: 100%;
+      height: 180px;
+      background: linear-gradient(135deg, #ccc 0%, #aaa 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      color: #666;
+    }
+
+    /* STEPS */
+    .steps {
+      counter-reset: step;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin: 24px 0;
+    }
+    .steps li {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--mid);
+    }
+    .steps li::before {
+      counter-increment: step;
+      content: counter(step);
+      min-width: 32px;
+      height: 32px;
+      background: var(--orange);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* CTA BUTTON */
+    .cta-block {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: var(--green-cta);
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 18px 40px;
+      border-radius: 6px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: background 0.2s, transform 0.1s;
+      box-shadow: 0 4px 14px rgba(27,122,62,0.35);
+      cursor: pointer;
+    }
+    .cta-btn:hover {
+      background: #155d30;
+      transform: translateY(-1px);
+    }
+    .cta-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* URGENCY SECTION */
+    .urgency-section {
+      background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+      border: 2px solid var(--orange-light);
+      border-radius: 12px;
+      padding: 32px;
+      margin: 40px 0;
+      text-align: center;
+    }
+    .urgency-section h2 {
+      margin-top: 0;
+      color: var(--dark);
+    }
+    .urgency-section p {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      color: var(--mid);
+      margin-bottom: 12px;
+    }
+
+    /* CHOICE SECTION */
+    .choice-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin: 24px 0;
+    }
+    .choice-bad, .choice-good {
+      border-radius: 10px;
+      padding: 24px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--mid);
+    }
+    .choice-bad {
+      background: #fef0f0;
+      border: 1px solid #f5c2c2;
+    }
+    .choice-good {
+      background: #f0faf3;
+      border: 1px solid #a8dfb8;
+    }
+    .choice-bad strong, .choice-good strong {
+      display: block;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .choice-bad strong { color: var(--red); }
+    .choice-good strong { color: var(--green); }
+
+    /* FAQ */
+    .faq-section {
+      margin: 48px 0;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-question {
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--dark);
+      padding: 20px 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      list-style: none;
+      user-select: none;
+    }
+    .faq-question::-webkit-details-marker { display: none; }
+    .faq-question .arrow {
+      font-size: 20px;
+      transition: transform 0.2s;
+      flex-shrink: 0;
+      color: var(--orange);
+    }
+    details[open] .faq-question .arrow { transform: rotate(180deg); }
+    .faq-answer {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--mid);
+      padding-bottom: 20px;
+      padding-right: 32px;
+    }
+
+    /* SECTION DIVIDER */
+    .section-divider {
+      border: none;
+      border-top: 2px solid var(--border);
+      margin: 48px 0;
+    }
+
+    /* STAR RATING */
+    .stars {
+      color: #f4a623;
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 2px solid var(--border);
+      padding: 32px 20px;
+      text-align: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a { color: var(--muted); }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      .choice-grid { grid-template-columns: 1fr; }
+      .before-after { grid-template-columns: 1fr; }
+      header { flex-direction: column; gap: 8px; text-align: center; }
+      .product-card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    ⚠️ Po 48 urah voda v rezervoarju ni več čista.
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">IZA<span>EFFECT</span></div>
+    <a href="mailto:info@iza.si" class="header-email">✉️ info@iza.si</a>
+  </header>
+
+  <!-- ARTICLE -->
+  <div class="article-wrap">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-category">Avtodom &amp; Higiena — Vodnik</div>
+      <h1>Kdaj ste nazadnje pomislili na to, kaj pijete v svojem avtodomu?</h1>
+      <div class="author-line">Marko, 45 let, 11 potovanj na leto</div>
+    </div>
+
+    <!-- ARTICLE INTRO -->
+    <div class="article-body">
+      <p>Vsaka pomlad se začne enako.</p>
+
+      <p>Nekje v marcu ali aprilu pride tisti dan, ko sonce malo bolj greje. Avtodom stoji v garaži že od oktobra. In ti veš, da je čas.</p>
+
+      <p>Zapelješ ven. Odpreš vrata, takoj za tem pa vonj, ki te spomni, da je bil revček parkiran celo zimo.</p>
+
+      <p><strong><em>Začneš z klasično rutino.</em></strong></p>
+
+      <p>Najprej gume, preveriš tlak, pogledaš ali ni katera spustila med mirovanjem. Nato baterija, pogosto prva šibka točka po daljšem mirovanju. Sledijo strešna okna in tesnila, ali ni kje zatekla voda. Preveriš luči, zavore, priključke.</p>
+
+      <p><strong>To je del, ki ga naredijo vsi.</strong></p>
+
+      <p>Potem greš noter. Pometeš. Obrišeš prah. Preveriš plin. Vklopiš hladilnik. Vse dela. Super.</p>
+
+      <p><strong><em>Dober občutek. Avtodom je spet živ.</em></strong></p>
+
+      <p>Nato pa prideš do vode.</p>
+
+      <p>Odpreš pipo. Malo počakaš, da steče.</p>
+
+      <p>In takoj ga zavohaš…</p>
+
+      <p>Ne gre za to, da bi bila voda vidno umazana. Ampak ta vonj. Malo zatohel, malo kovinski. <strong>Zelo neprijeten.</strong></p>
+
+      <p><em>Rezervoar pred zimo izprazniš. A bakterije in obloge ostanejo na stenah.</em></p>
+    </div>
+
+    <hr class="section-divider" />
+
+    <!-- BACTERIA SECTION -->
+    <h2>Problem, ki ga večina spregleda</h2>
+
+    <p>Ko parkiraš avtodom po potovanju, voda ostane notri. V rezervoarju. V ceveh. V bojlerju.</p>
+
+    <p><strong>Po 48 urah se začne bakterijska rast.</strong> To potrjujejo tudi strokovnjaki za obdelavo vode v avtodomih.</p>
+
+    <p>Po vrhu vsega še eno dejstvo.</p>
+
+    <p><strong>Legionela se razvija pri temperaturah med 25°C in 45°C.</strong> Ravno takrat, ko si ti na poletnih počitnicah v Crikvenici.</p>
+
+    <p>Ne prenaša se z vodo, ki jo piješ. <strong>Prenaša se po zraku, z vdihavanjem kapljic pri tuširanju.</strong></p>
+
+    <div class="callout info">
+      <div class="callout-title">Ste vedeli? 💡</div>
+      Biofilm je tanek, sluzast sloj, ki ga bakterije tvorijo na notranjih stenah cevi in rezervoarjev. Ko se enkrat naredi, navadna dezinfekcija ne pride skozi. Ščiti bakterije pod seboj in jih naredi odporne.
+    </div>
+
+    <p>Se spomniš, kdaj si zadnjič temeljito dezinficiral vodni sistem?</p>
+
+    <p>Bakterije v rezervoarju so samo del zgodbe. In to ni samo sveža voda.</p>
+
+    <p>V rezervoarju za sivo vodo se kopičijo odpadki iz umivalnika in tuša. <strong>Siva voda po enem ali dveh dneh postane enako problematična kot voda iz WC kasete.</strong> Bakterije. Obloge. Vonj, ki ga ni mogoče prezračiti.</p>
+
+    <div class="img-placeholder">📸 Prikaz biofilma v vodnem sistemu avtodoma</div>
+
+    <h2>Kaj večina ljudi počne, ko pomisli na to?</h2>
+
+    <p>Izperejo tank z klorom. In mislijo, da je to dovolj.</p>
+
+    <p>Ampak klor ima resne pomanjkljivosti:</p>
+
+    <ul class="cross-list">
+      <li>Poškoduje gumijasta tesnila in plastične dele v sistemu</li>
+      <li>Korodira kovinske površine bojlerjev</li>
+      <li>Pušča vonj in okus v vodi, ki ga je težko sprati</li>
+      <li>Ne prodre skozi biofilm, ki ščiti bakterije</li>
+    </ul>
+
+    <p>Takrat sem začel iskati nekaj drugega.</p>
+
+    <p>Rešitev brez klora. Brez agresivnih kemikalij. Brez vonja, ki ostane v sistemu. <strong>Rešitev, ki pokrije cel avtodom.</strong></p>
+
+    <p>Našel sem jo.</p>
+
+    <p><strong>IZAEFFECT je linija izdelkov, razvitih posebej za avtodomе, prikolice in plovila.</strong> Ne za domačo kuhinjo. Ne za industrijsko čiščenje. Točno za to, kar imamo mi.</p>
+
+    <div class="callout danger">
+      <div class="callout-title">Strokovnjaki opozarjajo ⚠️</div>
+      Biofilm se začne tvoriti že v 24 urah po tem, ko voda preneha teči. Ko je enkrat vzpostavljen, navadni čistilni postopki pogosto ne zadostujejo za njegovo popolno odstranitev.
+    </div>
+
+    <hr class="section-divider" />
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+      <div class="product-badge">Produkt 1 iz 4</div>
+      <h3>IZA Effect Water System</h3>
+      <p><em>Za vodni sistem — rezervoar sveže vode, cevi, pipe in bojler.</em></p>
+      <p>Dezinfekcijsko sredstvo za dezinfekcijo vodnega sistema. Razvito za avtodome, prikolice in plovila.</p>
+      <p><strong>Brez klora. Brez vonja. Brez agresivnih kemikalij. Brez opozorilnih simbolov.</strong></p>
+      <div class="before-after">
+        <div class="ba-block">
+          <div class="ba-label before">Prej</div>
+          <div class="ba-img">🔬 Bakterije &amp; biofilm</div>
+        </div>
+        <div class="ba-block">
+          <div class="ba-label after">Potem</div>
+          <div class="ba-img">✅ Čist sistem</div>
+        </div>
+      </div>
+      <ul class="check-list">
+        <li>Dezinficira celoten vodni sistem — rezervoar, cevi, pipe in bojler</li>
+        <li>Pomaga odstranjevati biofilm in nadzorovati mikroorganizme</li>
+        <li>Učinkuje baktericidno (EN 1040, EN 13727), fungicidno (EN 13624) in virucidno (EN 14476)</li>
+        <li>Aktivne snovi: aktivni kisik, dopolnjen s srebrovo soljo</li>
+        <li>Biorazgradljiva formulacija</li>
+      </ul>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+      <div class="product-badge">Produkt 2 iz 4</div>
+      <h3>IZAEFFECT Tank Fresh</h3>
+      <p><em>Za rezervoarje sive in črne vode ter WC kaseto.</em></p>
+      <p>Odpadni sistem ni samo vprašanje vonjave. V rezervoarjih se kopičijo obloge in bakterije, ki povzročajo neprijeten vonj.</p>
+      <p>Tank Fresh temeljito čisti notranjost rezervoarjev, odstranjuje obloge in pomaga ustvarjati manj ugodno okolje za bakterije, ki povzročajo vonj.</p>
+      <div class="img-placeholder">🪣 IZAEFFECT Tank Fresh — čisti rezervoarje</div>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+      <div class="product-badge">Produkt 3 iz 4</div>
+      <h3>IZAEFFECT Pure Sleep</h3>
+      <p><em>Za vzmetnico, sedeže in oblazinjenje.</em></p>
+      <p>Vzmetnica v avtodomu absorbira vse: vlago, znoj, umazanijo, dlako hišnih ljubljenčkov. Na dolgi rok to ni samo vprašanje vonjave.</p>
+      <p>IZAEFFECT Pure Sleep odstranjuje zahtevne madeže, vključno z madeži krvi, urina in izločkov.</p>
+      <div class="before-after">
+        <div class="ba-block">
+          <div class="ba-label before">Prej</div>
+          <div class="ba-img">😟 Madeži &amp; vonj</div>
+        </div>
+        <div class="ba-block">
+          <div class="ba-label after">Potem</div>
+          <div class="ba-img">😊 Sveže &amp; čisto</div>
+        </div>
+      </div>
+      <ul class="check-list">
+        <li>Deluje na sveže in stare madeže</li>
+        <li>Odstranjuje organske madeže — kri, urin, telesne tekočine</li>
+        <li>Odpravlja zatohel in plesniv vonj iz tekstila</li>
+        <li>Enostavna uporaba — poškropi, počakaš, obrišeš</li>
+        <li>Nežno do materialov. Primerno za redno uporabo.</li>
+      </ul>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="product-card">
+      <div class="product-badge">Produkt 4 iz 4</div>
+      <h3>IZAEFFECT Pure Air — Spray in Gel</h3>
+      <p><em>Za kabino, kuhinjo, kopalnico, spalnico.</em></p>
+      <p>Kuhanje. Mokra oblačila. Hišni ljubljenček po sprehodu. Deževni dan. V avtodomu je en prostor za vse. In vse vonjave ostanejo skupaj.</p>
+      <p><strong>IZAEFFECT Pure Air ne pokrije vonjav z vonjavami. Razgradi molekule, ki povzročajo vonj.</strong></p>
+      <div class="img-placeholder">🌿 IZAEFFECT Pure Air — naravna svežina</div>
+      <ul class="check-list">
+        <li>Razgradi molekule vonjav, ne maskira</li>
+        <li>Varen za hišne ljubljenčke — naravne sestavine z eteričnimi rastlinskimi olji</li>
+        <li>Čista gorska voda kot osnova</li>
+        <li>Trajna svežina, ne začasna</li>
+      </ul>
+    </div>
+
+    <hr class="section-divider" />
+
+    <!-- URGENCY -->
+    <div class="urgency-section">
+      <h2>Poletna sezona se bliža. 🌡️</h2>
+      <p>Ko temperatura zraste nad 25°C, se bakterijska rast drastično pospeši.</p>
+      <p><strong>To ni taktika. To je biologija.</strong></p>
+      <p>Sistem, ki ga zaščitiš pred sezono, ti da miren spanec ves čas potovanja.</p>
+    </div>
+
+    <!-- SPOTS MISSED -->
+    <h2>To so mesta, ki jih večina popolnoma spregleda. ⚠️</h2>
+    <ul class="cross-list">
+      <li>Vzmetnico in sedeže, ki absorbirajo znoj, vlago in dlako hišnih ljubljenčkov</li>
+      <li>Zaprt prostor kabine, kjer se vonjave kopičijo</li>
+      <li>Bojler, ki je pogosto pozabljeni del sistema</li>
+      <li>Rezervoar sive vode, ki postane problematičen v 1–2 dneh</li>
+    </ul>
+
+    <hr class="section-divider" />
+
+    <!-- STEPS -->
+    <h2>Kako naročiti — 4 koraki</h2>
+    <ol class="steps">
+      <li><strong>Korak 1:</strong> Klikni gumb spodaj in poglej, ali je paket še na zalogi.</li>
+      <li><strong>Korak 2:</strong> Izberi produkte. Če kupiš 3 ali več istega izdelka, prihraniš do 20 %.</li>
+      <li><strong>Korak 3:</strong> Zaključi naročilo. Dostava je brezplačna pri nakupu nad 70 €.</li>
+      <li><strong>Korak 4:</strong> Ko paket prispe, v 2 do 5 delovnih dneh, si vzemi čas in uredi cel sistem pred prvo potjo.</li>
+    </ol>
+
+    <div class="cta-block">
+      <a href="#ponudba" class="cta-btn">PREVERI PONUDBO IN PRIHRANI DO 20 %</a>
+      <div class="cta-sub">🚚 Brezplačna dostava pri nakupu nad 70 €</div>
+    </div>
+
+    <hr class="section-divider" />
+
+    <!-- CONSEQUENCES -->
+    <h2>Vsak dan brez zaščite je še en dan…</h2>
+    <ul class="cross-list">
+      <li>Bakterij, ki se razmnožujejo v rezervoarju sveže vode</li>
+      <li>Biofilma, ki ščiti mikroorganizme pred vsako dezinfekcijo</li>
+      <li>Vonjav, ki jih ne moreš prezračiti, ker nimajo enega izvora</li>
+      <li>Sistema, ki ga čistiš z belilom in ga počasi uničuješ od znotraj</li>
+    </ul>
+
+    <!-- TWO CHOICES -->
+    <h2>Imaš dve možnosti:</h2>
+    <div class="choice-grid">
+      <div class="choice-bad">
+        <strong>❌ Možnost 1</strong>
+        Ne narediš nič. Upaš, da bo v redu. Greš na pot in ne razmišljaš o tem. Dokler sistem ne da jasnega znaka, da nekaj ni v redu.
+      </div>
+      <div class="choice-good">
+        <strong>✅ Možnost 2</strong>
+        Urediš sistem enkrat, pred sezono. En paket. Štirje izdelki. Cel avtodom zaščiten od rezervoarja do vzmetnice. In greš na pot brez skrbi.
+      </div>
+    </div>
+
+    <div class="cta-block">
+      <a href="#ponudba" class="cta-btn">PREVERI PONUDBO IN PRIHRANI DO 20 %</a>
+      <div class="cta-sub">✅ Varno za plastiko, gumo in kovine &nbsp;|&nbsp; 🌿 Brez klora</div>
+    </div>
+
+    <hr class="section-divider" />
+
+    <!-- FAQ -->
+    <div class="faq-section">
+      <h2>Pogosta vprašanja</h2>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+          Ali je IZA Effect Water System varen za plastiko, gumo in kovine v sistemu?
+          <span class="arrow">▼</span>
+        </summary>
+        <div class="faq-answer">Da. Formulacija ne vsebuje klora in agresivnih kemikalij, ki poškodujejo materiale. Ravno to je ključna prednost pred klasičnimi rešitvami na osnovi belila.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+          Zakaj ne bi kar uporabil belila?
+          <span class="arrow">▼</span>
+        </summary>
+        <div class="faq-answer">Belilo pri dolgotrajni ali pogosti uporabi poškoduje gumijaste tesnile in plastične dele. Korodira kovinske površine bojlerjev. Pušča okus in vonj v sistemu. In ne prodre skozi biofilm, ki ščiti bakterije. IZAEFFECT Water System deluje brez klora in brez teh kompromisov.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+          Ali Tank Fresh dezinficira?
+          <span class="arrow">▼</span>
+        </summary>
+        <div class="faq-answer">Tank Fresh ni biocid. Je čistilo in nevtralizator vonjav za odpadne sisteme. Čisti rezervoarje, odstranjuje obloge in pomaga nadzorovati bakterije, ki povzročajo neprijetne vonjave. Za dezinfekcijo svežega vodnega sistema je v paketu Water System.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+          Ali Pure Air samo prekrije vonj z vonjavami?
+          <span class="arrow">▼</span>
+        </summary>
+        <div class="faq-answer">Ne. Deluje na principu razgradnje molekul, ki povzročajo vonj. Ne maskira. Rezultat je trajna svežina, ne začasna.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+          Ali je Pure Air varen za hišne ljubljenčke?
+          <span class="arrow">▼</span>
+        </summary>
+        <div class="faq-answer">Da. Temelji na naravnih sestavinah z eteričnimi rastlinskimi olji in čisto gorsko vodo. Primeren za prostore, kjer bivajo hišni ljubljenčki.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+          Ali Pure Sleep poškoduje tkanine?
+          <span class="arrow">▼</span>
+        </summary>
+        <div class="faq-answer">Ne. Formulacija je nežna do materialov in primerna za redno uporabo. Učinkovita pri zahtevnejših madežih brez poškodb tkanine.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-question">
+          Za katere vozila je paket primeren?
+          <span class="arrow">▼</span>
+        </summary>
+        <div class="faq-answer">Za avtodome, prikolice in plovila. Za rezervoarje sveže vode, cevi, pipe in bojlerje. Za rezervoarje sive in črne vode ter WC kasete. Za vzmetnice, sedeže, oblazinjenje in celoten bivalni prostor.</div>
+      </details>
+    </div>
+
+    <!-- FINAL CTA -->
+    <div id="ponudba" class="cta-block" style="margin-bottom: 60px;">
+      <div class="stars">★★★★★</div>
+      <p style="font-family:'Inter',sans-serif;font-size:15px;color:var(--muted);margin-bottom:24px;">
+        Ocenjeno 4.9/5 — stotine zadovoljnih lastnikov avtodomov
+      </p>
+      <a href="https://iza.si" class="cta-btn" style="font-size:18px;padding:22px 52px;">
+        PREVERI PONUDBO
+      </a>
+      <div class="cta-sub" style="margin-top:14px;">
+        🚚 Brezplačna dostava nad 70 € &nbsp;|&nbsp; 🔒 Varna plačila &nbsp;|&nbsp; 📦 2–5 delovnih dni
+      </div>
+    </div>
+
+  </div><!-- /article-wrap -->
+
+  <footer>
+    <p>© 2026 IZAEFFECT · <a href="mailto:info@iza.si">info@iza.si</a></p>
+    <p style="margin-top:8px;">Izdelki so namenjeni za uporabo v avtodomih, prikolicah in plovilih.</p>
+  </footer>
+
+</body>
+</html>
